@@ -1,0 +1,450 @@
+[
+ {
+  "slug": "movie-day-readers",
+  "category": "Events",
+  "alt": "Pupils holding their books at Movie Day",
+  "w": 1420,
+  "h": 960
+ },
+ {
+  "slug": "movie-day-1",
+  "category": "Events",
+  "alt": "Pupils posing at the Movie Day with Classmates banner",
+  "w": 1650,
+  "h": 2200
+ },
+ {
+  "slug": "movie-day-2",
+  "category": "Events",
+  "alt": "Pupils with popcorn at Movie Day",
+  "w": 1650,
+  "h": 2200
+ },
+ {
+  "slug": "movie-day-3",
+  "category": "Events",
+  "alt": "Pupils on the turf at Movie Day",
+  "w": 1650,
+  "h": 2200
+ },
+ {
+  "slug": "water-play",
+  "category": "Activities",
+  "alt": "Children exploring water play at the activity table",
+  "w": 958,
+  "h": 1280
+ },
+ {
+  "slug": "beads-1",
+  "category": "Activities",
+  "alt": "A pupil threading beads along the fence",
+  "w": 958,
+  "h": 1280
+ },
+ {
+  "slug": "beads-2",
+  "category": "Activities",
+  "alt": "Children working together on a threading activity",
+  "w": 958,
+  "h": 1280
+ },
+ {
+  "slug": "sensory-table",
+  "category": "Activities",
+  "alt": "Pupils at the sensory play table",
+  "w": 958,
+  "h": 1280
+ },
+ {
+  "slug": "bead-craft",
+  "category": "Activities",
+  "alt": "A pupil making a bead craft on the turf",
+  "w": 958,
+  "h": 1280
+ },
+ {
+  "slug": "first-letters",
+  "category": "Classroom",
+  "alt": "A young pupil practising in an exercise book",
+  "w": 958,
+  "h": 1280
+ },
+ {
+  "slug": "movie-day-4",
+  "category": "Events",
+  "alt": "Pupils at the Movie Day banner",
+  "w": 1237,
+  "h": 2200
+ },
+ {
+  "slug": "dress-up-1",
+  "category": "Activities",
+  "alt": "Pupils in the dress-up zone",
+  "w": 1237,
+  "h": 2200
+ },
+ {
+  "slug": "dress-up-2",
+  "category": "Activities",
+  "alt": "A pupil in the dress-up zone",
+  "w": 1237,
+  "h": 2200
+ },
+ {
+  "slug": "uniform-trio-1",
+  "category": "Campus",
+  "alt": "Pupils in Stanfield uniform outside the school",
+  "w": 1650,
+  "h": 2200
+ },
+ {
+  "slug": "uniform-duo",
+  "category": "Campus",
+  "alt": "Two pupils in Stanfield uniform with books",
+  "w": 1650,
+  "h": 2200
+ },
+ {
+  "slug": "courtyard",
+  "category": "Campus",
+  "alt": "A pupil in the school courtyard",
+  "w": 1650,
+  "h": 2200
+ },
+ {
+  "slug": "reading-together",
+  "category": "Campus",
+  "alt": "Pupils reading together in the courtyard",
+  "w": 1650,
+  "h": 2200
+ },
+ {
+  "slug": "senior-trio",
+  "category": "Campus",
+  "alt": "Senior pupils in uniform",
+  "w": 1650,
+  "h": 2200
+ },
+ {
+  "slug": "uniform-trio-2",
+  "category": "Campus",
+  "alt": "Pupils in uniform by the school entrance",
+  "w": 1650,
+  "h": 2200
+ },
+ {
+  "slug": "smile",
+  "category": "Campus",
+  "alt": "A smiling pupil in uniform",
+  "w": 1650,
+  "h": 2200
+ },
+ {
+  "slug": "entrance",
+  "category": "Campus",
+  "alt": "Pupils at the school entrance",
+  "w": 1650,
+  "h": 2200
+ },
+ {
+  "slug": "secondary-trio",
+  "category": "Campus",
+  "alt": "Secondary students in uniform",
+  "w": 1650,
+  "h": 2200
+ },
+ {
+  "slug": "secondary-1",
+  "category": "Campus",
+  "alt": "A secondary student in front of the school building",
+  "w": 1650,
+  "h": 2200
+ },
+ {
+  "slug": "secondary-2",
+  "category": "Campus",
+  "alt": "Secondary students in front of the school building",
+  "w": 1650,
+  "h": 2200
+ },
+ {
+  "slug": "friends",
+  "category": "Campus",
+  "alt": "Two students posing together",
+  "w": 1650,
+  "h": 2200
+ },
+ {
+  "slug": "secondary-3",
+  "category": "Campus",
+  "alt": "Secondary students in the courtyard",
+  "w": 1650,
+  "h": 2200
+ },
+ {
+  "slug": "secondary-4",
+  "category": "Campus",
+  "alt": "A secondary student by the Stanfield banner",
+  "w": 1650,
+  "h": 2200
+ },
+ {
+  "slug": "celebrate",
+  "category": "Campus",
+  "alt": "A student celebrating with a book",
+  "w": 1650,
+  "h": 2200
+ },
+ {
+  "slug": "turf",
+  "category": "Campus",
+  "alt": "A pupil on the school turf",
+  "w": 1650,
+  "h": 2200
+ },
+ {
+  "slug": "movie-day-5",
+  "category": "Events",
+  "alt": "A pupil with popcorn at Movie Day",
+  "w": 1650,
+  "h": 2200
+ },
+ {
+  "slug": "movie-day-6",
+  "category": "Events",
+  "alt": "Pupils at Movie Day",
+  "w": 1650,
+  "h": 2200
+ },
+ {
+  "slug": "movie-day-7",
+  "category": "Events",
+  "alt": "Pupils with popcorn",
+  "w": 1650,
+  "h": 2200
+ },
+ {
+  "slug": "movie-day-8",
+  "category": "Events",
+  "alt": "Pupils at the Movie Day banner",
+  "w": 1650,
+  "h": 2200
+ },
+ {
+  "slug": "christmas-1",
+  "category": "Events",
+  "alt": "Christmas party on the school turf",
+  "w": 1080,
+  "h": 715
+ },
+ {
+  "slug": "christmas-2",
+  "category": "Events",
+  "alt": "Pupils at the Christmas party",
+  "w": 1080,
+  "h": 715
+ },
+ {
+  "slug": "christmas-3",
+  "category": "Events",
+  "alt": "Pupils in festive outfits",
+  "w": 1080,
+  "h": 715
+ },
+ {
+  "slug": "christmas-4",
+  "category": "Events",
+  "alt": "The whole school at the Christmas party",
+  "w": 1080,
+  "h": 715
+ },
+ {
+  "slug": "christmas-5",
+  "category": "Events",
+  "alt": "Pupils by the Christmas tree",
+  "w": 1080,
+  "h": 715
+ },
+ {
+  "slug": "christmas-6",
+  "category": "Events",
+  "alt": "Pupils in Christmas pyjamas",
+  "w": 1080,
+  "h": 715
+ },
+ {
+  "slug": "christmas-7",
+  "category": "Events",
+  "alt": "Christmas group photo",
+  "w": 1080,
+  "h": 715
+ },
+ {
+  "slug": "science-fair",
+  "category": "Classroom",
+  "alt": "Students presenting a science project",
+  "w": 1080,
+  "h": 720
+ },
+ {
+  "slug": "party-hall",
+  "category": "Events",
+  "alt": "Pupils celebrating in the hall",
+  "w": 1080,
+  "h": 720
+ },
+ {
+  "slug": "activity-tables",
+  "category": "Activities",
+  "alt": "Children at the activity tables",
+  "w": 1080,
+  "h": 720
+ },
+ {
+  "slug": "joy",
+  "category": "Events",
+  "alt": "A pupil cheering with sunglasses",
+  "w": 1080,
+  "h": 720
+ },
+ {
+  "slug": "craft-time",
+  "category": "Activities",
+  "alt": "Children gathered around a craft activity",
+  "w": 1080,
+  "h": 720
+ },
+ {
+  "slug": "celebration",
+  "category": "Events",
+  "alt": "Students at a celebration in the hall",
+  "w": 1080,
+  "h": 720
+ },
+ {
+  "slug": "culture-1",
+  "category": "Events",
+  "alt": "Cultural Day, a pupil and parent",
+  "w": 1080,
+  "h": 718
+ },
+ {
+  "slug": "culture-parade",
+  "category": "Events",
+  "alt": "Cultural Day parade",
+  "w": 1080,
+  "h": 718
+ },
+ {
+  "slug": "culture-2",
+  "category": "Events",
+  "alt": "Cultural Day, a pupil and parent in traditional attire",
+  "w": 1080,
+  "h": 718
+ },
+ {
+  "slug": "culture-3",
+  "category": "Events",
+  "alt": "Cultural Day, a pupil and parent",
+  "w": 1080,
+  "h": 718
+ },
+ {
+  "slug": "science-lab",
+  "category": "Facilities",
+  "alt": "The science laboratory",
+  "w": 1024,
+  "h": 577
+ },
+ {
+  "slug": "nursery",
+  "category": "Facilities",
+  "alt": "Nursery section",
+  "w": 1080,
+  "h": 724
+ },
+ {
+  "slug": "play-class",
+  "category": "Facilities",
+  "alt": "Play class and multi-purpose hall",
+  "w": 1080,
+  "h": 825
+ },
+ {
+  "slug": "sick-bay",
+  "category": "Facilities",
+  "alt": "The sick bay",
+  "w": 1080,
+  "h": 724
+ },
+ {
+  "slug": "uniform-hall",
+  "category": "Campus",
+  "alt": "Students in uniform with books",
+  "w": 1280,
+  "h": 1172
+ },
+ {
+  "slug": "little-ones",
+  "category": "Campus",
+  "alt": "Young pupils in uniform outside the school",
+  "w": 1729,
+  "h": 1401
+ },
+ {
+  "slug": "lab-coats",
+  "category": "Classroom",
+  "alt": "Students in lab coats",
+  "w": 1889,
+  "h": 1473
+ },
+ {
+  "slug": "lab-lesson",
+  "category": "Classroom",
+  "alt": "A science lesson in the lab",
+  "w": 1650,
+  "h": 2200
+ },
+ {
+  "slug": "lab-skeleton",
+  "category": "Classroom",
+  "alt": "Students studying a skeleton model in the lab",
+  "w": 1704,
+  "h": 1089
+ },
+ {
+  "slug": "computer-lab",
+  "category": "Classroom",
+  "alt": "Students working on laptops in the computer lab",
+  "w": 1785,
+  "h": 1161
+ },
+ {
+  "slug": "turf-play",
+  "category": "Activities",
+  "alt": "Pupils playing with building blocks on the turf",
+  "w": 2200,
+  "h": 1650
+ },
+ {
+  "slug": "classroom",
+  "category": "Classroom",
+  "alt": "Pupils in the classroom",
+  "w": 2200,
+  "h": 1422
+ },
+ {
+  "slug": "uniform-girls",
+  "category": "Campus",
+  "alt": "Pupils in uniform",
+  "w": 1769,
+  "h": 1615
+ },
+ {
+  "slug": "lab-group",
+  "category": "Classroom",
+  "alt": "Students gathered around the skeleton model",
+  "w": 921,
+  "h": 606
+ }
+]

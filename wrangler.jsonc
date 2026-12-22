@@ -1,0 +1,19 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "stanfield-web",
+  "main": ".open-next/worker.js",
+  "compatibility_date": "2026-12-01",
+  "compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
+  "assets": {
+    "directory": ".open-next/assets",
+    "binding": "ASSETS"
+  },
+  "observability": {
+    "enabled": true
+  }
+  // To serve on the school's domain, uncomment and adjust once the zone is on Cloudflare:
+  // "routes": [
+  //   { "pattern": "stanfieldschool.com", "custom_domain": true },
+  //   { "pattern": "www.stanfieldschool.com", "custom_domain": true }
+  // ]
+}
