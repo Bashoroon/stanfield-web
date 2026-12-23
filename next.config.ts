@@ -23,6 +23,8 @@ const nextConfig: NextConfig = {
       { source: "/gallery", destination: "/our-gallery", permanent: true },
       { source: "/classes", destination: "/about-us#programmes", permanent: true },
       { source: "/events", destination: "/event", permanent: true },
+      { source: "/event/stanfest-splendor", destination: "/event/historic-day", permanent: true },
+      { source: "/event/graduation-day", destination: "/event", permanent: true },
       {
         source: "/fun-science-experiments-for-curious-minds-at-stanfield-comprehensive-academy",
         destination: "/blog/fun-science-experiments-for-curious-minds",

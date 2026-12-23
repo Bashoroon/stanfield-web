@@ -117,11 +117,11 @@ export default function Home() {
             </Link>
           </div>
 
-          <ul className="mt-14 grid gap-5 lg:grid-cols-3">
+          <ul className="mt-14 grid gap-5 md:grid-cols-2">
             {events.map((e, i) => (
               <Reveal as="li" key={e.slug} delay={i * 100}>
-                <Link href={`/event/${e.slug}`} className="group relative block aspect-[4/5] overflow-hidden rounded-[2rem]">
-                  <Image src={photo(e.image, "sm")} alt="" fill sizes="(min-width: 1024px) 33vw, 100vw" className="object-cover transition duration-1000 group-hover:scale-110" />
+                <Link href={`/event/${e.slug}`} className="group relative block aspect-[4/5] overflow-hidden rounded-[2rem] md:aspect-[4/3]">
+                  <Image src={photo(e.image)} alt="" fill sizes="(min-width: 768px) 50vw, 100vw" className="object-cover transition duration-1000 group-hover:scale-110" />
                   <div className="absolute inset-0 bg-gradient-to-t from-navy-950 via-navy-950/30 to-transparent" />
                   <div className="absolute left-6 top-6 rounded-2xl bg-white px-4 py-3 text-center text-navy-900">
                     <p className="font-display text-4xl leading-none">{formatDate(e.date, { day: "2-digit" })}</p>
