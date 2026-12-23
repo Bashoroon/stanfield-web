@@ -124,12 +124,12 @@ export function Footer() {
           </div>
         </div>
 
-        <div className="flex flex-col justify-between gap-3 border-t border-white/10 py-6 text-sm sm:flex-row">
+        <div className="flex flex-col items-center justify-between gap-2 border-t border-white/10 py-6 text-center text-sm sm:flex-row sm:text-left">
           <p>© 2026 SCA. All rights reserved</p>
           <p>
             Web Development by{" "}
             <a href="https://lawalx.com.ng" className="text-white hover:text-gold-300">
-              LawalX
+              LawalX Tech
             </a>
           </p>
         </div>

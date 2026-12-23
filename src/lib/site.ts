@@ -100,12 +100,12 @@ export const care = [
   { title: "Children Safety", text: "Ensuring a safe and secure environment for all.", icon: "shield" },
 ] as const;
 
-export const stats = [
+export const stats: { value: number; suffix: string; label: string; note?: string; static?: boolean }[] = [
   { value: 100, suffix: "+", label: "Trained Educators" },
-  { value: 600, suffix: "+", label: "Number of Students" },
-  { value: 15, suffix: "+", label: "Years of Experience" },
+  { value: 3, suffix: "", label: "School Sections", note: "Nursery, Primary & Secondary" },
+  { value: 2018, suffix: "", label: "Year Founded", static: true },
   { value: 100, suffix: "+", label: "Outdoor Activities" },
-] as const;
+];
 
 export const testimonials = [
   {

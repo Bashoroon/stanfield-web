@@ -69,11 +69,11 @@ export default function Home() {
             </div>
           </div>
           <div className="absolute -bottom-6 left-1/2 flex -translate-x-1/2 items-center gap-4 rounded-full bg-gold-500 py-3 pl-3 pr-7 shadow-2xl shadow-gold-600/30 sm:left-auto sm:right-8 sm:translate-x-0">
-            <span className="font-display grid size-14 place-items-center rounded-full bg-navy-900 text-xl text-gold-300">15+</span>
+            <span className="font-display grid size-14 place-items-center rounded-full bg-navy-900 text-base text-gold-300">2018</span>
             <span className="text-sm font-bold leading-tight text-navy-950">
-              Years of
+              Nurturing
               <br />
-              Experience
+              since
             </span>
           </div>
         </Reveal>
@@ -208,9 +208,12 @@ export default function Home() {
           <dl className="mt-16 grid grid-cols-2 gap-px overflow-hidden rounded-[2rem] bg-white/10 lg:grid-cols-4">
             {stats.map((s, i) => (
               <Reveal key={s.label} delay={i * 100} className="flex flex-col-reverse bg-navy-950/60 p-8 text-center backdrop-blur md:p-12">
-                <dt className="mt-2 text-sm font-semibold uppercase tracking-[0.2em] text-white/60">{s.label}</dt>
+                <dt className="mt-2 text-sm font-semibold uppercase tracking-[0.2em] text-white/60">
+                  {s.label}
+                  {s.note && <span className="mt-1 block text-xs font-medium normal-case tracking-normal text-white/45">{s.note}</span>}
+                </dt>
                 <dd className="font-display text-6xl text-gold-300 md:text-7xl">
-                  <Counter value={s.value} suffix={s.suffix} />
+                  {s.static ? s.value : <Counter value={s.value} suffix={s.suffix} />}
                 </dd>
               </Reveal>
             ))}
