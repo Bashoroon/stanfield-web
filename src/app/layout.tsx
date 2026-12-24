@@ -22,7 +22,7 @@ const manrope = Manrope({
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
   title: {
-    default: `${site.motto.toUpperCase()} | ${site.name.toUpperCase()}`,
+    default: `${site.name} | ${site.motto}`,
     template: `%s | ${site.name}`,
   },
   description:

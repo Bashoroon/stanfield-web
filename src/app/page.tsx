@@ -14,10 +14,10 @@ import { featureIcon } from "@/components/icons";
 import { events, formatDate, posts } from "@/lib/content";
 import type { Metadata } from "next";
 import { pageMeta } from "@/lib/seo";
-import { care, environment, highlights, photo, pillars, stats, testimonialsIntro } from "@/lib/site";
+import { care, environment, highlights, photo, pillars, site, stats, testimonialsIntro } from "@/lib/site";
 
 export const metadata: Metadata = pageMeta({
-  title: "BIG THINKING TOWARDS GREATER ACHIEVEMENT | STANFIELD COMPREHENSIVE ACADEMY",
+  title: `${site.name} | ${site.motto}`,
   absoluteTitle: true,
   description:
     "Stanfield Comprehensive Academy is a nursery, primary and secondary school in Okha, Benin City, Edo State, with caring teachers, science and computer labs, and a Montessori-inspired curriculum. Admissions open.",
