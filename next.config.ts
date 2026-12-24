@@ -16,6 +16,17 @@ const nextConfig: NextConfig = {
   // Photos are pre-optimised to WebP at build-asset time (public/images),
   // so Next's runtime optimiser (and a Cloudflare Images binding) isn't needed.
   images: { unoptimized: true },
+  // The *.workers.dev address is a preview: keep it out of search results so it
+  // never competes with stanfieldschool.com (canonical URLs point there too).
+  async headers() {
+    return [
+      {
+        source: "/:path*",
+        has: [{ type: "host", value: "(?<host>.*)\\.workers\\.dev" }],
+        headers: [{ key: "X-Robots-Tag", value: "noindex, nofollow" }],
+      },
+    ];
+  },
   // Keep links from the old WordPress site working.
   async redirects() {
     return [

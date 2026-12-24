@@ -8,6 +8,17 @@ import { Reveal } from "@/components/reveal";
 import { CtaBand } from "@/components/cta-band";
 import { events, formatDate, getEvent } from "@/lib/content";
 import { photo, site } from "@/lib/site";
+import { JsonLd } from "@/components/json-ld";
+import { abs, breadcrumbSchema, pageMeta } from "@/lib/seo";
+
+/** "2pm" -> "14:00", "11am" -> "11:00" */
+function to24h(t: string) {
+  const m = t.match(/^(\d{1,2})(?::(\d{2}))?\s*(am|pm)$/i);
+  if (!m) return "00:00";
+  let h = Number(m[1]) % 12;
+  if (m[3].toLowerCase() === "pm") h += 12;
+  return `${String(h).padStart(2, "0")}:${m[2] ?? "00"}`;
+}
 
 export function generateStaticParams() {
   return events.map((e) => ({ slug: e.slug }));
@@ -16,7 +27,13 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: PageProps<"/event/[slug]">): Promise<Metadata> {
   const { slug } = await params;
   const event = getEvent(slug);
-  return event ? { title: event.title, description: event.summary } : {};
+  if (!event) return {};
+  return pageMeta({
+    title: `${event.title}, ${formatDate(event.date)}`,
+    description: `${event.title} at Stanfield Comprehensive Academy, Benin City on ${formatDate(event.date)}, ${event.time}. ${event.summary}`,
+    path: `/event/${event.slug}`,
+    image: { url: photo(event.image), alt: event.title },
+  });
 }
 
 export default async function EventPage({ params }: PageProps<"/event/[slug]">) {
@@ -32,8 +49,29 @@ export default async function EventPage({ params }: PageProps<"/event/[slug]">) 
     { icon: User, label: "Organizer", value: event.organizer },
   ];
 
+  const [startTime, endTime] = event.time.split("–").map((t) => to24h(t.trim()));
+  const eventSchema = {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    name: event.title,
+    description: event.summary,
+    startDate: `${event.date}T${startTime}:00+01:00`,
+    endDate: `${event.date}T${endTime}:00+01:00`,
+    eventStatus: "https://schema.org/EventScheduled",
+    eventAttendanceMode: "https://schema.org/OfflineEventAttendanceMode",
+    image: [abs(photo(event.image))],
+    url: abs(`/event/${event.slug}`),
+    location: {
+      "@type": "Place",
+      name: site.name,
+      address: { "@type": "PostalAddress", streetAddress: "km 15, Stanfield Way, Okha II, Sapele Road bypass", addressLocality: "Benin City", addressRegion: "Edo State", addressCountry: "NG" },
+    },
+    organizer: { "@type": "Organization", name: site.name, url: site.url },
+  };
+
   return (
     <>
+      <JsonLd data={[eventSchema, breadcrumbSchema([{ name: "Events", path: "/event" }, { name: event.title, path: `/event/${event.slug}` }])]} />
       <PageHero title={event.title} eyebrow={formatDate(event.date)} image={event.image} crumbs={[{ label: "Events", href: "/event" }]} />
 
       <section className="mx-auto grid max-w-7xl gap-12 px-6 py-24 lg:grid-cols-[1.5fr_1fr]">

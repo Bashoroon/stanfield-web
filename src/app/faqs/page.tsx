@@ -7,16 +7,32 @@ import { Reveal } from "@/components/reveal";
 import { Eyebrow } from "@/components/eyebrow";
 import { FaqList } from "@/components/faq";
 import { CtaBand } from "@/components/cta-band";
+import { JsonLd } from "@/components/json-ld";
+import { pageMeta, breadcrumbSchema } from "@/lib/seo";
 import { admissionFaqs, dressCode, dressCodeFaqs, generalFaqs, photo } from "@/lib/site";
 
-export const metadata: Metadata = {
-  title: "FAQs",
-  description: "Admission process, dress code and general questions about Stanfield Comprehensive Academy.",
+export const metadata: Metadata = pageMeta({
+  title: "FAQs: Admission, Dress Code & School Hours",
+  description:
+    "Answers for parents: admission and entrance examination, weekly dress code, school hours (7:45am–3pm), curriculum, meals, safety and transport at Stanfield Comprehensive Academy.",
+  path: "/faqs",
+});
+
+const faqSchema = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: [
+    ...admissionFaqs,
+    { q: "What are the dress codes for the week?", a: dressCode.map((d) => `${d.day}: ${d.wear}`).join(" ") },
+    ...dressCodeFaqs,
+    ...generalFaqs,
+  ].map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
 };
 
 export default function FaqsPage() {
   return (
     <>
+      <JsonLd data={[faqSchema, breadcrumbSchema([{ name: "FAQs", path: "/faqs" }])]} />
       <PageHero title="FAQs" eyebrow="Questions & answers" intro="Everything parents usually ask about admission, uniforms and school life." image="uniform-hall" position="50% 25%" />
 
       <section className="mx-auto grid max-w-7xl gap-14 px-6 py-24 lg:grid-cols-[1fr_2fr]">

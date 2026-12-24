@@ -6,11 +6,15 @@ import { Eyebrow } from "@/components/eyebrow";
 import { ContactForm } from "@/components/contact-form";
 import { socialIcon } from "@/components/social-icons";
 import { site } from "@/lib/site";
+import { JsonLd } from "@/components/json-ld";
+import { pageMeta, breadcrumbSchema } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "Contact Us",
-  description: "Visit, call or email Stanfield Comprehensive Academy, km 15 Stanfield Way, Okha II, Benin City.",
-};
+export const metadata: Metadata = pageMeta({
+  title: "Contact Us & Admissions",
+  description:
+    "Admission enquiries: call 07067740286, email support@stanfieldschool.com or visit km 15, Stanfield Way, Okha II, Sapele Road bypass, Benin City. Open Mon–Fri, 8am–5pm.",
+  path: "/contact-us",
+});
 
 const cards = [
   { icon: MapPin, title: "Our Location", body: site.address, href: `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(site.mapQuery)}`, cta: "Get directions" },
@@ -21,6 +25,7 @@ const cards = [
 export default function ContactPage() {
   return (
     <>
+      <JsonLd data={breadcrumbSchema([{ name: "Contact Us", path: "/contact-us" }])} />
       <PageHero
         title="Contact Us"
         eyebrow="Ready For Admission"

@@ -6,7 +6,9 @@ import { ArrowLeft } from "lucide-react";
 import { PostCard } from "@/components/cards";
 import { CtaBand } from "@/components/cta-band";
 import { formatDate, getPost, posts } from "@/lib/content";
-import { photo } from "@/lib/site";
+import { photo, site } from "@/lib/site";
+import { JsonLd } from "@/components/json-ld";
+import { abs, breadcrumbSchema, pageMeta } from "@/lib/seo";
 
 export function generateStaticParams() {
   return posts.map((p) => ({ slug: p.slug }));
@@ -15,9 +17,15 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: PageProps<"/blog/[slug]">): Promise<Metadata> {
   const { slug } = await params;
   const post = getPost(slug);
-  return post
-    ? { title: post.title, description: post.excerpt, openGraph: { type: "article", images: [photo(post.image)] } }
-    : {};
+  if (!post) return {};
+  return pageMeta({
+    title: post.title,
+    description: post.excerpt,
+    path: `/blog/${post.slug}`,
+    image: { url: photo(post.image), alt: post.title },
+    type: "article",
+    publishedTime: post.date,
+  });
 }
 
 export default async function PostPage({ params }: PageProps<"/blog/[slug]">) {
@@ -26,8 +34,24 @@ export default async function PostPage({ params }: PageProps<"/blog/[slug]">) {
   if (!post) notFound();
   const more = posts.filter((p) => p.slug !== post.slug).slice(0, 3);
 
+  const postSchema = {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    headline: post.title,
+    description: post.excerpt,
+    image: [abs(photo(post.image))],
+    datePublished: post.date,
+    dateModified: post.date,
+    author: { "@type": "Person", name: post.author },
+    publisher: { "@type": "Organization", name: site.name, logo: { "@type": "ImageObject", url: abs("/images/brand/crest.png") } },
+    mainEntityOfPage: abs(`/blog/${post.slug}`),
+    articleSection: post.categories[0],
+    inLanguage: "en-NG",
+  };
+
   return (
     <>
+      <JsonLd data={[postSchema, breadcrumbSchema([{ name: "Blog", path: "/blog" }, { name: post.title, path: `/blog/${post.slug}` }])]} />
       <article>
         <header className="relative isolate overflow-hidden bg-navy-950 pb-40 pt-44 text-white">
           <div aria-hidden="true" className="absolute -right-32 top-0 -z-10 size-[36rem] rounded-full bg-navy-700/40 blur-3xl" />

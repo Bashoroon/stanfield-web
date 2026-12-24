@@ -60,7 +60,7 @@ export function HeroCarousel() {
       }}
     >
       <h1 className="sr-only">
-        {site.name}, {site.addressShort}
+        {site.name}: Nursery, Primary and Secondary School in Benin City, Edo State
       </h1>
       {heroSlides.map((slide, i) => {
         const active = i === index;

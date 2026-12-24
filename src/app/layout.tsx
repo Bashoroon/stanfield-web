@@ -3,6 +3,8 @@ import { Fraunces, Manrope } from "next/font/google";
 import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
 import { site } from "@/lib/site";
+import { keywords, ogImage, schoolSchema, websiteSchema } from "@/lib/seo";
+import { JsonLd } from "@/components/json-ld";
 import "./globals.css";
 
 const fraunces = Fraunces({
@@ -20,40 +22,38 @@ const manrope = Manrope({
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
   title: {
-    default: `${site.name} | Nursery, Primary & Secondary School in Benin City`,
+    default: `${site.motto.toUpperCase()} | ${site.name.toUpperCase()}`,
     template: `%s | ${site.name}`,
   },
   description:
-    "Stanfield Comprehensive Academy, Benin City: a nurturing nursery, primary and secondary school. Big Thinking Towards Greater Achievement.",
-  icons: { icon: "/images/brand/crest.png", apple: "/images/brand/crest.png" },
+    "Stanfield Comprehensive Academy is a nursery, primary and secondary school in Okha, Benin City, Edo State. Big Thinking Towards Greater Achievement.",
+  applicationName: site.name,
+  keywords,
+  authors: [{ name: site.name, url: site.url }],
+  creator: "LawalX Tech",
+  publisher: site.name,
+  category: "education",
+  formatDetection: { telephone: true, email: true, address: true },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1, "max-video-preview": -1 },
+  },
   openGraph: {
     type: "website",
     siteName: site.name,
-    images: [{ url: "/images/photos/lab-coats.webp", width: 1889, height: 1473 }],
+    locale: "en_NG",
+    images: [ogImage],
+  },
+  twitter: { card: "summary_large_image", images: [ogImage.url] },
+  other: {
+    "geo.region": "NG-ED",
+    "geo.placename": "Benin City",
   },
 };
 
 export const viewport: Viewport = {
   themeColor: "#0d2347",
-};
-
-const jsonLd = {
-  "@context": "https://schema.org",
-  "@type": "School",
-  name: site.name,
-  url: site.url,
-  logo: `${site.url}/images/brand/crest.png`,
-  telephone: site.phone,
-  email: site.email,
-  slogan: site.motto,
-  address: {
-    "@type": "PostalAddress",
-    streetAddress: "km 15, Stanfield Way, Okha II, Sapele Road bypass",
-    addressLocality: "Benin City",
-    addressRegion: "Edo State",
-    addressCountry: "NG",
-  },
-  sameAs: site.socials.map((s) => s.href),
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
@@ -71,10 +71,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           {children}
         </main>
         <Footer />
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
-        />
+        <JsonLd data={[schoolSchema, websiteSchema]} />
       </body>
     </html>
   );

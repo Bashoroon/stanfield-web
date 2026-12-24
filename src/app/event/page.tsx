@@ -7,16 +7,21 @@ import { Eyebrow } from "@/components/eyebrow";
 import { CtaBand } from "@/components/cta-band";
 import { events } from "@/lib/content";
 import { photo, teamText } from "@/lib/site";
+import { JsonLd } from "@/components/json-ld";
+import { pageMeta, breadcrumbSchema } from "@/lib/seo";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMeta({
   title: "Events",
-  description: "School events and activities at Stanfield Comprehensive Academy, Benin City.",
-};
+  description:
+    "School events at Stanfield Comprehensive Academy, Benin City: Movie Date with Classmates, Historic Day and more celebrations for pupils, parents and staff.",
+  path: "/event",
+});
 
 export default function EventsPage() {
   const sorted = [...events].sort((a, b) => b.date.localeCompare(a.date));
   return (
     <>
+      <JsonLd data={breadcrumbSchema([{ name: "Events", path: "/event" }])} />
       <PageHero title="Events" eyebrow="School calendar" intro="Celebrations, festivals and special days that bring our school community together." image="culture-parade" position="50% 40%" />
 
       <section className="mx-auto max-w-5xl px-6 py-24">

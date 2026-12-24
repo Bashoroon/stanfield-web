@@ -7,12 +7,16 @@ import { Reveal } from "@/components/reveal";
 import { Eyebrow } from "@/components/eyebrow";
 import { FaqList } from "@/components/faq";
 import { CtaBand } from "@/components/cta-band";
+import { pageMeta, breadcrumbSchema } from "@/lib/seo";
+import { JsonLd } from "@/components/json-ld";
 import { generalFaqs, mission, photo, programmes, teamText, timeline, vision } from "@/lib/site";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMeta({
   title: "About Us",
-  description: "Our vision, mission, story and programmes at Stanfield Comprehensive Academy, Benin City.",
-};
+  description:
+    "Our vision, mission and story since 2018: Stanfield Comprehensive Academy is a nursery, primary and secondary school in Benin City with qualified tutors and a Montessori-inspired curriculum.",
+  path: "/about-us",
+});
 
 const teamPhotos = ["lab-lesson", "classroom", "culture-1", "craft-time"];
 const galleryStrip = ["christmas-1", "joy", "culture-parade", "party-hall", "science-fair", "christmas-6"];
@@ -20,6 +24,7 @@ const galleryStrip = ["christmas-1", "joy", "culture-parade", "party-hall", "sci
 export default function AboutPage() {
   return (
     <>
+      <JsonLd data={breadcrumbSchema([{ name: "About Us", path: "/about-us" }])} />
       <PageHero
         title="About Us"
         eyebrow="Stanfield Comprehensive Academy"
