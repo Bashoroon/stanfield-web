@@ -120,7 +120,7 @@ export function Header() {
           </p>
           <p className="flex items-center gap-5">
             {site.portals.map((p) => (
-              <a key={p.href} href={p.href} className="inline-flex items-center gap-1 hover:text-gold-300">
+              <a key={p.label} href={p.href} className="inline-flex items-center gap-1 hover:text-gold-300">
                 {p.label} <ArrowUpRight className="size-3" aria-hidden="true" />
               </a>
             ))}
@@ -205,9 +205,9 @@ export function Header() {
           <a href={`mailto:${site.email}`} className="block">
             {site.email}
           </a>
-          <div className="flex gap-4 pt-4 text-sm">
+          <div className="flex flex-wrap gap-3 pt-4 text-sm">
             {site.portals.map((p) => (
-              <a key={p.href} href={p.href} className="rounded-full border border-white/20 px-4 py-2">
+              <a key={p.label} href={p.href} className="rounded-full border border-white/20 px-4 py-2">
                 {p.label}
               </a>
             ))}

@@ -88,7 +88,7 @@ export function Footer() {
                 </Link>
               </li>
               {site.portals.map((p) => (
-                <li key={p.href}>
+                <li key={p.label}>
                   <a href={p.href} className="inline-flex items-center gap-1 transition hover:text-white">
                     {p.label} <ArrowUpRight className="size-3.5" aria-hidden="true" />
                   </a>

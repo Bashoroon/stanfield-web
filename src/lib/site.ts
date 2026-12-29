@@ -18,7 +18,8 @@ export const site = {
     { label: "TikTok", href: "https://www.tiktok.com/@stanfieldschool" },
   ],
   portals: [
-    { label: "Student Portal", href: "https://portal.stanfieldschool.com/student/login" },
+    { label: "Student Portal", href: "https://portal.stanfieldschool.com" },
+    { label: "Parent Portal", href: "https://portal.stanfieldschool.com" },
     { label: "Staff Portal", href: "https://portal.stanfieldschool.com" },
   ],
 } as const;
